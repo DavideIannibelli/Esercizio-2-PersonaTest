@@ -12,4 +12,11 @@ public class Persona {
 		int secondi = 60;
 			System.out.println("Tu vivi da " + eta*giorni +" giorni e " + eta*giorni*ore*minuti*secondi + " secondi");
 }
+	public void conversioneGradi() {
+		double gradiF = 80.5;
+		double gradiC = (gradiF - 32) * 5.0 / 9.0;
+		System.out.println("Ci sono " + gradiC+ "°C o se vuoi saperlo in gradi Fahrenheit "+ gradiF +"°F");
+		
+		
+	}
 }

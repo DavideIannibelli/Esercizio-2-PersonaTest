@@ -6,6 +6,7 @@ public class PersonaTest {
 		Persona miaPersona = new Persona();
 		miaPersona.eta=2;
 		miaPersona.calcolaEta();
+		miaPersona.conversioneGradi();
 
 	}
 
