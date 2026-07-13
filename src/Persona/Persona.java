@@ -10,7 +10,12 @@ public class Persona {
 		int ore = 24;
 		int minuti = 60;
 		int secondi = 60;
-			System.out.println("Tu vivi da " + eta*giorni +" giorni e " + eta*giorni*ore*minuti*secondi + " secondi");
+		
+		int etaGiorni = eta * giorni;
+		long etaSecondi = (long) etaGiorni * ore * minuti * secondi;
+		
+		
+			System.out.println("Tu vivi da " + etaGiorni+" giorni e " + etaSecondi + " secondi");
 }
 	public void conversioneGradi() {
 		double gradiF = 80.5;
